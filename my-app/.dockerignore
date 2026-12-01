@@ -1,0 +1,13 @@
+node_modules
+.next
+.vercel
+.env*
+*.md
+tests
+test-results
+playwright-report
+playwright.config.ts
+scripts
+tsconfig.tsbuildinfo
+Dockerfile
+.dockerignore

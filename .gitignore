@@ -1,1 +1,6 @@
 vercel-token
+
+# Infra secrets (kubeconfig, registry password) - never commit
+Infra/**/Creds/
+Infra/**/*.secret.yaml
+Infra/**/.env*
